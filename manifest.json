@@ -1,0 +1,10 @@
+{
+  "name": "Grow 2027 Vision Binder",
+  "short_name": "Grow 2027",
+  "description": "Personal vision binder for goals, daily tasks, savings and journaling.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f5f1e6",
+  "theme_color": "#234c3a",
+  "icons": []
+}
